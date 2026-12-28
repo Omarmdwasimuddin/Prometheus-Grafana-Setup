@@ -27,6 +27,10 @@ sudo apt install -y grafana
 sudo systemctl start grafana-server
 sudo systemctl enable grafana-server
 ```
+>Browser-
+```text
+http://localhost:3000/
+```
 ---
 
 ####
