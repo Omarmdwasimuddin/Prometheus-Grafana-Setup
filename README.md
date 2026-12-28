@@ -158,4 +158,7 @@ http://localhost:9090
 > click: + icon
 <img width="313" height="218" alt="image" src="https://github.com/user-attachments/assets/4bbad8a8-28a4-4c05-accf-4d87424100cd" />
 
+> title e daw: NestApp ---> click: Save
+<img width="496" height="295" alt="image" src="https://github.com/user-attachments/assets/047f3c58-9b74-46f5-88b3-eeb353428f73" />
+
 ---
