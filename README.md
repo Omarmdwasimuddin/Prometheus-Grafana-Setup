@@ -142,4 +142,6 @@ sudo systemctl restart prometheus
 http://localhost:3000/
 ```
 > click: Connections ---> Data sources ---> Add data source ---> select & click: Prometheus
+<img width="1209" height="535" alt="image" src="https://github.com/user-attachments/assets/a13fa390-f5cd-430b-b389-2f654eba6b93" />
+
 ---
