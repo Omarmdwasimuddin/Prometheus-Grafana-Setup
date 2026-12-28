@@ -54,6 +54,19 @@ code .
 ```
 ---
 
+#### `main.ts`
+```ts
+import { NestFactory } from '@nestjs/core';
+import { AppModule } from './app.module';
+
+async function bootstrap() {
+  const app = await NestFactory.create(AppModule);
+  await app.listen(process.env.PORT ?? 3001);
+}
+bootstrap();
+```
+---
+
 #### edit config file
 ```bash
 sudo nano /etc/prometheus/prometheus.yml
