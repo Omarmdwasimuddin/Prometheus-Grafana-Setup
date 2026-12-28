@@ -126,6 +126,9 @@ http://localhost:3001/metrics
 ```bash
 sudo nano /etc/prometheus/prometheus.yml
 ```
+> keyboard e arrow sign chepe ekdom niche eshe nicher picture er moto line na thakle banaw then Ctrl+s diye save koro.
+<img width="801" height="253" alt="image" src="https://github.com/user-attachments/assets/daa5acf3-b915-424b-83ef-ce058dba808d" />
+
 ---
 
 ####
