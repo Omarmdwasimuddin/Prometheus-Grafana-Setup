@@ -118,6 +118,8 @@ npm run start
 ```text
 http://localhost:3001/metrics
 ```
+<img width="741" height="852" alt="image" src="https://github.com/user-attachments/assets/24ca54f4-c34f-4636-a4f4-0d26319caa53" />
+
 ---
 
 #### edit config file
