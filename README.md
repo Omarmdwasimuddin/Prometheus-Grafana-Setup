@@ -155,4 +155,7 @@ http://localhost:9090
 > click: Dashboards ---> click: New ---> click: New dashboard
 <img width="1542" height="434" alt="image" src="https://github.com/user-attachments/assets/3bcf1dbe-1b44-41c9-8279-51b40a52151a" />
 
+> click: + icon
+<img width="313" height="218" alt="image" src="https://github.com/user-attachments/assets/4bbad8a8-28a4-4c05-accf-4d87424100cd" />
+
 ---
