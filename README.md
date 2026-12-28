@@ -163,4 +163,7 @@ http://localhost:9090
 
 <img width="771" height="403" alt="image" src="https://github.com/user-attachments/assets/e4ad1507-9243-486e-80e1-9df603970292" />
 
+> click: Edit
+<img width="1223" height="419" alt="image" src="https://github.com/user-attachments/assets/09c9a51f-c8bd-4a4f-94f3-2d9e05fc578f" />
+
 ---
