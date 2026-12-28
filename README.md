@@ -152,4 +152,7 @@ http://localhost:9090
 > scroll kore niche eshe Save & test click koro.
 <img width="411" height="97" alt="image" src="https://github.com/user-attachments/assets/3bad7734-8f45-4fc3-955d-90dca12a86ed" />
 
+> click: Dashboards ---> click: New ---> click: New dashboard
+<img width="1542" height="434" alt="image" src="https://github.com/user-attachments/assets/3bcf1dbe-1b44-41c9-8279-51b40a52151a" />
+
 ---
