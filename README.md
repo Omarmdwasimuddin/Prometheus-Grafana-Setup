@@ -161,4 +161,6 @@ http://localhost:9090
 > title e daw: NestApp ---> click: Save
 <img width="496" height="295" alt="image" src="https://github.com/user-attachments/assets/047f3c58-9b74-46f5-88b3-eeb353428f73" />
 
+<img width="771" height="403" alt="image" src="https://github.com/user-attachments/assets/e4ad1507-9243-486e-80e1-9df603970292" />
+
 ---
