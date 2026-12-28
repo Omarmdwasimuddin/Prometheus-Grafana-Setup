@@ -136,3 +136,10 @@ sudo nano /etc/prometheus/prometheus.yml
 sudo systemctl restart prometheus
 ```
 ---
+
+#### 
+```text
+http://localhost:3000/
+```
+> click: Connections ---> Data sources ---> Add data source --->
+---
