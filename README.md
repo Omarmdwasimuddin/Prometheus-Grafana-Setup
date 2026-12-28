@@ -111,6 +111,12 @@ export class AppController {
 ```
 ---
 
+####
+```bash
+npm run start
+```
+---
+
 #### edit config file
 ```bash
 sudo nano /etc/prometheus/prometheus.yml
