@@ -41,7 +41,13 @@ http://localhost:3000/
 
 #### Create new nest js app
 ```bash
-
+nest new nest-monitoring -p npm
+```
+```bash
+cd nest-monitoring
+```
+```bash
+npm install prom-client @willsoto/nestjs-prometheus
 ```
 ---
 
