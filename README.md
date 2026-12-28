@@ -166,4 +166,7 @@ http://localhost:9090
 > click: Edit
 <img width="1223" height="419" alt="image" src="https://github.com/user-attachments/assets/09c9a51f-c8bd-4a4f-94f3-2d9e05fc578f" />
 
+> click: Configur visualization
+<img width="1150" height="385" alt="image" src="https://github.com/user-attachments/assets/6989635d-390d-4776-8268-3d611cd90a1e" />
+
 ---
