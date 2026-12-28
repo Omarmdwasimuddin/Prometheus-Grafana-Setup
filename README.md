@@ -115,6 +115,9 @@ export class AppController {
 ```bash
 npm run start
 ```
+```text
+http://localhost:3001/metrics
+```
 ---
 
 #### edit config file
