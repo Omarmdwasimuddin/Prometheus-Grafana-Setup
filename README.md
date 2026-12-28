@@ -51,9 +51,9 @@ npm install prom-client @willsoto/nestjs-prometheus
 ```
 ---
 
-####
+#### edit config file
 ```bash
-
+sudo nano /etc/prometheus/prometheus.yml
 ```
 ---
 
