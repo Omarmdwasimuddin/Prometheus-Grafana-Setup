@@ -31,6 +31,8 @@ sudo systemctl enable grafana-server
 ```text
 http://localhost:3000/
 ```
+<img width="566" height="557" alt="image" src="https://github.com/user-attachments/assets/9ce1dd4e-22d3-4a8d-86e1-6ed30103ebea" />
+
 ---
 
 ####
