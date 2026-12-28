@@ -49,6 +49,9 @@ cd nest-monitoring
 ```bash
 npm install prom-client @willsoto/nestjs-prometheus
 ```
+```bash
+code .
+```
 ---
 
 #### edit config file
