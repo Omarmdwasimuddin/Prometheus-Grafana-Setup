@@ -142,6 +142,7 @@ sudo systemctl restart prometheus
 http://localhost:3000/
 ```
 > click: Connections ---> Data sources ---> Add data source ---> select & click: Prometheus
+> Prometheus server URL *
 ```text
 http://localhost:9090
 ```
