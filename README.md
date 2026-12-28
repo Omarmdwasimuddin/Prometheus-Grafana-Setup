@@ -67,15 +67,31 @@ bootstrap();
 ```
 ---
 
-#### edit config file
+#### `app.module.ts`
 ```bash
-sudo nano /etc/prometheus/prometheus.yml
+import { Module } from '@nestjs/common';
+import { AppController } from './app.controller';
+import { PrometheusModule, makeCounterProvider } from '@willsoto/nestjs-prometheus';
+
+@Module({
+  imports: [
+    PrometheusModule.register(),
+  ],
+  controllers: [AppController],
+  providers: [
+    makeCounterProvider({
+      name: 'nestjs_http_requests_total',
+      help: 'Total HTTP Request Count',
+    }),
+  ],
+})
+export class AppModule {}
 ```
 ---
 
-####
+#### edit config file
 ```bash
-
+sudo nano /etc/prometheus/prometheus.yml
 ```
 ---
 
