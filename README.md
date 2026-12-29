@@ -177,4 +177,5 @@ http://localhost:9090
 > Refresh korlei monitoring hobe.
 <img width="1226" height="797" alt="image" src="https://github.com/user-attachments/assets/35e6989f-0b1a-4785-8704-e6eb1086c45a" />
 
+> Note: faka url er prometheus rakha jabe na rakhle error dibe
 ---
