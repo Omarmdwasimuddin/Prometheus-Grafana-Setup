@@ -169,9 +169,12 @@ http://localhost:9090
 > click: Configur visualization
 <img width="1150" height="385" alt="image" src="https://github.com/user-attachments/assets/6989635d-390d-4776-8268-3d611cd90a1e" />
 
-> select: Code ---> Metrics browser e value daw.
+> select: Code ---> Metrics browser e value daw then save koro.
 <img width="515" height="70" alt="image" src="https://github.com/user-attachments/assets/75ab33a6-e063-40c1-b2b3-81663328a28e" />
 
 <img width="767" height="325" alt="image" src="https://github.com/user-attachments/assets/b1b6e88d-77e4-42e8-8d1c-cf16b4a1d979" />
+
+> Refresh korlei monitoring hobe.
+<img width="1226" height="797" alt="image" src="https://github.com/user-attachments/assets/35e6989f-0b1a-4785-8704-e6eb1086c45a" />
 
 ---
